@@ -1,0 +1,54 @@
+{
+  "run": "https://github.com/panagiotagrosdouli/Neural-Navigator/actions/runs/50034318826",
+  "job": 154239859791,
+  "source": "observed completed GitHub Actions job output",
+  "analysis": {
+    "scope": "paired synthetic seed-level percentile bootstrap; marginal intervals without multiplicity adjustment",
+    "baseline": "learned",
+    "candidate": "guarded",
+    "draws": 4000,
+    "groups": {
+      "all": {
+        "accuracy": {
+          "n": 30,
+          "mean_difference": 0.021666666666666636,
+          "ci95": [
+            0.017333333333333315,
+            0.025999999999999968
+          ],
+          "positive": 27,
+          "negative": 0,
+          "ties": 3,
+          "baseline_mean": 0.9063333333333333,
+          "candidate_mean": 0.9279999999999999
+        },
+        "false_accept_rate": {
+          "n": 30,
+          "mean_difference": -0.025758159420194368,
+          "ci95": [
+            -0.030896474545828213,
+            -0.020732293302272442
+          ],
+          "positive": 0,
+          "negative": 27,
+          "ties": 3,
+          "baseline_mean": 0.025758159420194368,
+          "candidate_mean": 0
+        },
+        "false_reject_rate": {
+          "n": 30,
+          "mean_difference": 0,
+          "ci95": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 30,
+          "baseline_mean": 0.44279878223968483,
+          "candidate_mean": 0.44279878223968483
+        }
+      }
+    }
+  }
+}
