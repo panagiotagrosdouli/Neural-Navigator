@@ -1,0 +1,712 @@
+{
+  "project": "Neural Navigator",
+  "scope": "actual ROS 2 DDS responses to synthetic algorithm inputs; not physical robot footage",
+  "frames": [
+    {
+      "label": "Command: go to lab",
+      "payload": {
+        "command": "go to lab",
+        "landmarks": [
+          [
+            "lab",
+            [
+              7,
+              0
+            ]
+          ],
+          [
+            "office",
+            [
+              7,
+              7
+            ]
+          ],
+          [
+            "storage",
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            "mug",
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            "mug",
+            [
+              6,
+              6
+            ]
+          ]
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "size": [
+          8,
+          8
+        ],
+        "blocked": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      "reply": {
+        "id": "demo-0",
+        "ok": true,
+        "result": {
+          "path": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "steps": 13
+        }
+      },
+      "roundtrip_ms": 112.32799200000088
+    },
+    {
+      "label": "Command: go to office",
+      "payload": {
+        "command": "go to office",
+        "landmarks": [
+          [
+            "lab",
+            [
+              7,
+              0
+            ]
+          ],
+          [
+            "office",
+            [
+              7,
+              7
+            ]
+          ],
+          [
+            "storage",
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            "mug",
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            "mug",
+            [
+              6,
+              6
+            ]
+          ]
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "size": [
+          8,
+          8
+        ],
+        "blocked": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      "reply": {
+        "id": "demo-1",
+        "ok": true,
+        "result": {
+          "path": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "steps": 14
+        }
+      },
+      "roundtrip_ms": 23.640014999998016
+    },
+    {
+      "label": "Command: go to storage",
+      "payload": {
+        "command": "go to storage",
+        "landmarks": [
+          [
+            "lab",
+            [
+              7,
+              0
+            ]
+          ],
+          [
+            "office",
+            [
+              7,
+              7
+            ]
+          ],
+          [
+            "storage",
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            "mug",
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            "mug",
+            [
+              6,
+              6
+            ]
+          ]
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "size": [
+          8,
+          8
+        ],
+        "blocked": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      "reply": {
+        "id": "demo-2",
+        "ok": false,
+        "error": "unreachable"
+      },
+      "roundtrip_ms": 23.60416000000143
+    },
+    {
+      "label": "Command: go to mug",
+      "payload": {
+        "command": "go to mug",
+        "landmarks": [
+          [
+            "lab",
+            [
+              7,
+              0
+            ]
+          ],
+          [
+            "office",
+            [
+              7,
+              7
+            ]
+          ],
+          [
+            "storage",
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            "mug",
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            "mug",
+            [
+              6,
+              6
+            ]
+          ]
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "size": [
+          8,
+          8
+        ],
+        "blocked": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      "reply": {
+        "id": "demo-3",
+        "ok": false,
+        "error": "unknown or ambiguous landmark"
+      },
+      "roundtrip_ms": 0.22805400000081022
+    },
+    {
+      "label": "Command: do not go to lab",
+      "payload": {
+        "command": "do not go to lab",
+        "landmarks": [
+          [
+            "lab",
+            [
+              7,
+              0
+            ]
+          ],
+          [
+            "office",
+            [
+              7,
+              7
+            ]
+          ],
+          [
+            "storage",
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            "mug",
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            "mug",
+            [
+              6,
+              6
+            ]
+          ]
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "size": [
+          8,
+          8
+        ],
+        "blocked": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      "reply": {
+        "id": "demo-4",
+        "ok": false,
+        "error": "outside supported grammar"
+      },
+      "roundtrip_ms": 0.2091459999995493
+    },
+    {
+      "label": "Command: go to lab",
+      "payload": {
+        "command": "go to lab",
+        "landmarks": [
+          [
+            "lab",
+            [
+              7,
+              0
+            ]
+          ],
+          [
+            "office",
+            [
+              7,
+              7
+            ]
+          ],
+          [
+            "storage",
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            "mug",
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            "mug",
+            [
+              6,
+              6
+            ]
+          ]
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "size": [
+          8,
+          8
+        ],
+        "blocked": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      },
+      "reply": {
+        "id": "demo-5",
+        "ok": true,
+        "result": {
+          "path": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "steps": 13
+        }
+      },
+      "roundtrip_ms": 23.48454999999916
+    }
+  ]
+}
