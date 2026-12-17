@@ -1,0 +1,19 @@
+{
+  "scope": "Single synthetic pilot run; not hardware or external validation",
+  "source": "GitHub Actions Python 3.12 job log",
+  "run_url": "https://github.com/panagiotagrosdouli/Neural-Navigator/actions/runs/50025800858",
+  "evaluated_commit": "ade803f48fe6f721627919b18579fea39f8bebf4",
+  "seed": 42,
+  "steps": 100,
+  "unit_tests": {
+    "passed": 3,
+    "total": 3
+  },
+  "metrics": {
+    "cases": 100,
+    "correct_decisions": 100,
+    "accepted": 47,
+    "scope": "constructed grammar cases, not natural-language generalization"
+  },
+  "interpretation": "Pilot outcome; multiple independent seeds and stronger baselines required."
+}
