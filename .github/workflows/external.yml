@@ -1,0 +1,25 @@
+name: External dataset evaluation
+on:
+  push:
+    paths:
+      - 'neural_navigator/external_eval.py'
+      - 'tests/test_external.py'
+      - '.github/workflows/external.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_external.py -v
+      - run: python -m neural_navigator.external_eval
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-evaluation
+          path: results/external.json
