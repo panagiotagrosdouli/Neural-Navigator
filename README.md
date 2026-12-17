@@ -1,5 +1,7 @@
 # Neural-Navigator
 
+**Native Gazebo / RViz2:** [Commissioning protocol](docs/NATIVE_DEMO.md) · [Native CI and recording](https://github.com/panagiotagrosdouli/Neural-Navigator/actions/workflows/native-demo.yml). Native evidence and mission outcome must be verified before claiming success.
+
 ## ROS 2 video demo
 
 [![Recorded algorithm demo](docs/demo/preview.png)](docs/demo/demo.mp4)
