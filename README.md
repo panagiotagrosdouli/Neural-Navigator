@@ -28,3 +28,7 @@ Related research: [DynNav](https://github.com/panagiotagrosdouli/DynNav). No cod
 - Report failure cases, uncertainty intervals and reproducible configuration.
 
 License: MIT.
+
+## Robustness evaluation
+
+[Phase 3 protocol](docs/PHASE3.md) · [CI results and artifacts](https://github.com/panagiotagrosdouli/Neural-Navigator/actions/workflows/phase3.yml).
