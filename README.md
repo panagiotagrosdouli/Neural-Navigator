@@ -36,3 +36,9 @@ License: MIT.
 ## ROS 2 Jazzy research adapter
 
 [Interface and demo](docs/ROS2.md) · [ROS 2 CI](https://github.com/panagiotagrosdouli/Neural-Navigator/actions/workflows/ros2.yml).
+
+## ROS 2 video demo
+
+[![Recorded algorithm demo](docs/demo/preview.png)](docs/demo/demo.mp4)
+
+[Video and telemetry](docs/demo/README.md) · [CI recording](https://github.com/panagiotagrosdouli/Neural-Navigator/actions/workflows/ros-video.yml). Visualization of executed DDS route-planning replies; not robot motion footage.
