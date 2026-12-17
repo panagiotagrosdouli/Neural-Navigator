@@ -1,0 +1,16 @@
+{
+  "scope": "Independent post-run review of original CI artifact and published mission summary. Not hardware validation.",
+  "source_run": "https://github.com/panagiotagrosdouli/Neural-Navigator/actions/runs/50039876527",
+  "artifact": "https://github.com/panagiotagrosdouli/Neural-Navigator/actions/runs/50039876527/artifacts/17108742719",
+  "artifact_video_decoded": true,
+  "artifact_manifest_verified": true,
+  "artifact_preview_checked_for_gazebo_and_rviz": true,
+  "original_commissioning_flag": true,
+  "ground_truth_displacement_m": {
+    "0": 2.0573830074661106
+  },
+  "last_commanded_goal_error_m": {
+    "0": 0.8071848272059462
+  },
+  "interpretation": "Capture and motion are verified; the original odometry-based pass criterion does not establish ground-truth waypoint accuracy."
+}
