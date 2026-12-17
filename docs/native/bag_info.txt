@@ -1,0 +1,18 @@
+
+Files:             bag_0.mcap
+Bag size:          3.2 MiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          20.254545872s
+Start:             Dec 17 2026 11:16:30.728845142 (1797506190.728845142)
+End:               Dec 17 2026 11:16:50.983391014 (1797506210.983391014)
+Messages:          12310
+Topic information: Topic: /bot0/cmd_vel | Type: geometry_msgs/msg/Twist | Count: 372 | Serialization Format: cdr
+                   Topic: /bot0/odom | Type: nav_msgs/msg/Odometry | Count: 569 | Serialization Format: cdr
+                   Topic: /bot0/path | Type: nav_msgs/msg/Path | Count: 371 | Serialization Format: cdr
+                   Topic: /clock | Type: rosgraph_msgs/msg/Clock | Count: 9687 | Serialization Format: cdr
+                   Topic: /demo/markers | Type: visualization_msgs/msg/MarkerArray | Count: 371 | Serialization Format: cdr
+                   Topic: /demo/status | Type: std_msgs/msg/String | Count: 371 | Serialization Format: cdr
+                   Topic: /model/bot0/pose | Type: tf2_msgs/msg/TFMessage | Count: 569 | Serialization Format: cdr
+Service:           0
+Service information: 
