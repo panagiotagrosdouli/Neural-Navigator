@@ -1,5 +1,12 @@
 # Neural-Navigator
 
+## Stabilized chassis — independent waypoint validation
+
+[![Actual stabilized Gazebo recording](docs/native-stable/preview.png)](docs/native-stable/mission.mp4)
+
+[New native MP4](docs/native-stable/mission.mp4) · [Measured waypoint errors](docs/native-stable/mission.json) · [CI](https://github.com/panagiotagrosdouli/Neural-Navigator/actions/runs/50048682149). All five measured waypoints passed the 0.23 m tolerance; maximum error 0.223 m. Ground truth was used for acceptance, not control. One commissioning run, no collision-freedom or hardware claim.
+
+
 ## Actual Gazebo + RViz2 recording
 
 [![Native Gazebo and RViz2 desktop capture](docs/native/preview.png)](docs/native/mission.mp4)
