@@ -1,0 +1,33 @@
+{
+  "command": "go to lab",
+  "landmarks": [
+    [
+      "lab",
+      [
+        3,
+        0
+      ]
+    ],
+    [
+      "office",
+      [
+        3,
+        3
+      ]
+    ]
+  ],
+  "start": [
+    0,
+    0
+  ],
+  "size": [
+    4,
+    4
+  ],
+  "blocked": [
+    [
+      1,
+      0
+    ]
+  ]
+}
